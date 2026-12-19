@@ -1,0 +1,12 @@
+=== Lean 4.35.0 (-DwarningAsError=true) ===
+'PC14334.recorded_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14334.direct_and_auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14334.discarded_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14334.missing_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14334.common_decoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14334.telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14334.cut_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Offline Verifier (python3 -I -B verify_pc14334.py) ===
+PASS 65536 CSS matrix entries, 1536 path flags, 2048 rational stress cases
+Negative controls detected 3840 CSS and 96 validity mismatches, and an invalid fixed precision.
